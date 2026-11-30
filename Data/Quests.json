@@ -2441,7 +2441,7 @@
     "removed_update_id": null,
     "season_id": null,
     "tracker": "[[269],[[0,[[3,1],6,1]]],[0,[[7,[38,false,0,0]],[7,[39,false,0,0]],[7,[40,false,0,0]],[7,[41,false,0,0]]]]]",
-    "trackerV2": "",
+    "trackerV2": "[{\"QuestId\":269,\"Tasks\":[{\"type\":1,\"Map\":{\"AreaId\":3,\"InfoId\":1,\"Display\":\"3-1\"},\"Rank\":6,\"Count\":1}],\"Conditions\":{\"Definitions\":[],\"Condition\":{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":3,\"Id\":38,\"Remodel\":0},{\"type\":3,\"Id\":39,\"Remodel\":0},{\"type\":3,\"Id\":40,\"Remodel\":0},{\"type\":3,\"Id\":41,\"Remodel\":0}]}}}]",
     "progressResetType": null
   },
   {
