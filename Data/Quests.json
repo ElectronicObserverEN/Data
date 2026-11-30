@@ -3071,7 +3071,7 @@
     "removed_update_id": null,
     "season_id": null,
     "tracker": "[[314],[[9,[4,8]]],[0,[]]]",
-    "trackerV2": "",
+    "trackerV2": "[{\"QuestId\":314,\"Tasks\":[{\"type\":6,\"Rank\":4,\"Count\":8}],\"Conditions\":{\"Definitions\":[]}}]",
     "progressResetType": null
   },
   {
