@@ -2636,7 +2636,7 @@
     "removed_update_id": null,
     "season_id": null,
     "tracker": "[[282],[[0,[[2,5],6,1]],[0,[[5,5],6,1]],[0,[[6,4],6,1]]],[0,[[0,[1,[[5,[541,1,2]],[5,[541,2,2]]]]],[0,[1,[[5,[573,1,2]],[5,[573,2,2]]]]]]]]",
-    "trackerV2": "",
+    "trackerV2": "[{\"QuestId\":282,\"Tasks\":[{\"type\":1,\"Map\":{\"AreaId\":2,\"InfoId\":5,\"Display\":\"2-5\"},\"Rank\":6,\"Count\":1},{\"type\":1,\"Map\":{\"AreaId\":5,\"InfoId\":5,\"Display\":\"5-5\"},\"Rank\":6,\"Count\":1},{\"type\":1,\"Map\":{\"AreaId\":6,\"InfoId\":4,\"Display\":\"6-4\"},\"Rank\":6,\"Count\":1}],\"Conditions\":{\"Definitions\":[],\"Condition\":{\"type\":6,\"Positions\":[1,2],\"Condition\":{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":3,\"Id\":541,\"Remodel\":2},{\"type\":3,\"Id\":573,\"Remodel\":2}]}}}}]",
     "progressResetType": null
   },
   {
