@@ -3506,7 +3506,7 @@
     "removed_update_id": null,
     "season_id": null,
     "tracker": "[[344],[[9,[5,4]]],[0,[[8,[[[471,false,0,0],[64,false,0,0],[65,false,0,0]],2]]]]]",
-    "trackerV2": "",
+    "trackerV2": "[{\"QuestId\":344,\"Tasks\":[{\"type\":6,\"Rank\":5,\"Count\":4}],\"Conditions\":{\"Definitions\":[],\"Condition\":{\"type\":7,\"Count\":2,\"Operator\":0,\"Condition\":{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":3,\"Id\":65,\"Remodel\":0},{\"type\":3,\"Id\":64,\"Remodel\":0},{\"type\":3,\"Id\":471,\"Remodel\":0}]}}}}]",
     "progressResetType": null
   },
   {
@@ -3521,7 +3521,7 @@
     "removed_update_id": null,
     "season_id": null,
     "tracker": "[[345],[[9,[5,4]]],[0,[[3,[[[439,false,0],[78,false,0],[571,false,0],[515,false,0],[519,false,0],[520,false,0],[901,false,0]],4]]]]]",
-    "trackerV2": "",
+    "trackerV2": "[{\"QuestId\":345,\"Tasks\":[{\"type\":6,\"Rank\":5,\"Count\":4}],\"Conditions\":{\"Definitions\":[],\"Condition\":{\"type\":7,\"Count\":4,\"Operator\":0,\"Condition\":{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":3,\"Id\":439,\"Remodel\":0},{\"type\":3,\"Id\":78,\"Remodel\":0},{\"type\":3,\"Id\":515,\"Remodel\":0},{\"type\":3,\"Id\":571,\"Remodel\":0},{\"type\":5,\"ShipClass\":82}]}}}}]",
     "progressResetType": null
   },
   {
