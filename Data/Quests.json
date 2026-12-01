@@ -8501,7 +8501,7 @@
     "removed_update_id": null,
     "season_id": null,
     "tracker": "[[967],[[8,[[7,4],1]]],[0,[]]]",
-    "trackerV2": "[{\"QuestId\":967,\"Tasks\":[{\"type\":5,\"Map\":{\"AreaId\":7,\"InfoId\":4,\"Display\":\"7-4\"},\"Count\":1}],\"Conditions\":{\"Definitions\":[]}}]",
+    "trackerV2": "{\"QuestId\":967,\"Tasks\":[{\"type\":5,\"Map\":{\"AreaId\":7,\"InfoId\":4,\"Display\":\"7-4\"},\"Count\":1}],\"Conditions\":{\"Definitions\":[]}}",
     "progressResetType": null
   },
   {
