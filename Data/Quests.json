@@ -13856,7 +13856,7 @@
     "removed_update_id": null,
     "season_id": 48,
     "tracker": "",
-    "trackerV2": "{\"QuestId\":1110,\"Tasks\":[{\"type\":7,\"Id\":129,\"Count\":4}],\"Conditions\":{\"Definitions\":[],\"Condition\":{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":6,\"Positions\":[1],\"Condition\":{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":3,\"Id\":135,\"Remodel\":0},{\"type\":8,\"Level\":100}]}}]},{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":6,\"Positions\":[1],\"Condition\":{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":3,\"Id\":988,\"Remodel\":0}]}}]}]}}}",
+    "trackerV2": "{\"QuestId\":1110,\"Tasks\":[{\"type\":7,\"Id\":129,\"Count\":4}],\"Conditions\":{\"Definitions\":[]}}",
     "progressResetType": null
   },
   {
