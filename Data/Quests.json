@@ -3431,7 +3431,7 @@
     "removed_update_id": null,
     "season_id": null,
     "tracker": "",
-    "trackerV2": "",
+    "trackerV2": "{\"QuestId\":339,\"Tasks\":[{\"type\":6,\"Rank\":6,\"Count\":3}],\"Conditions\":{\"Definitions\":[],\"Condition\":{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":3,\"Id\":12,\"Remodel\":0},{\"type\":3,\"Id\":486,\"Remodel\":0},{\"type\":3,\"Id\":13,\"Remodel\":0},{\"type\":3,\"Id\":14,\"Remodel\":0}]}}}",
     "progressResetType": 1
   },
   {
