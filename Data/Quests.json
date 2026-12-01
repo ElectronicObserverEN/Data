@@ -7660,8 +7660,8 @@
     "added_update_id": null,
     "removed_update_id": null,
     "season_id": null,
-    "tracker": "",
-    "trackerV2": "",
+    "tracker": "[[903],[[0,[[5,1],6,1]],[0,[[5,4],6,1]],[0,[[6,4],6,1]],[0,[[6,5],6,1]]],[0,[[7,[622,true,1,0]],[0,[1,[[8,[[[164,false,0,0],[1,false,0,0],[2,false,0,0],[31,false,0,0],[165,false,0,0],[30,false,0,0]],2]],[7,[488,false,1,0]]]]]]]]",
+    "trackerV2": "{\"QuestId\":903,\"Tasks\":[{\"type\":1,\"Map\":{\"AreaId\":5,\"InfoId\":1,\"Display\":\"5-1\"},\"Rank\":6,\"Count\":1},{\"type\":1,\"Map\":{\"AreaId\":5,\"InfoId\":4,\"Display\":\"5-4\"},\"Rank\":6,\"Count\":1},{\"type\":1,\"Map\":{\"AreaId\":6,\"InfoId\":4,\"Display\":\"6-4\"},\"Rank\":6,\"Count\":1},{\"type\":1,\"Map\":{\"AreaId\":6,\"InfoId\":5,\"Display\":\"6-5\"},\"Rank\":6,\"Count\":1}],\"Conditions\":{\"Definitions\":[],\"Condition\":{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":6,\"Positions\":[1],\"Condition\":{\"type\":3,\"Id\":622,\"Remodel\":1}},{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":7,\"Count\":2,\"Operator\":0,\"Condition\":{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":3,\"Id\":164,\"Remodel\":0},{\"type\":3,\"Id\":1,\"Remodel\":0},{\"type\":3,\"Id\":2,\"Remodel\":0},{\"type\":3,\"Id\":31,\"Remodel\":0},{\"type\":3,\"Id\":165,\"Remodel\":0},{\"type\":3,\"Id\":30,\"Remodel\":0}]}},{\"type\":3,\"Id\":488,\"Remodel\":1}]}]}}}",
     "progressResetType": null
   },
   {
