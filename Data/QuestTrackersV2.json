@@ -171,6 +171,7 @@
 	{"QuestId":1164,"Tasks":[{"type":7,"Id":10,"Count":8},{"type":7,"Id":45,"Count":8},{"type":7,"Id":47,"Count":4}],"Conditions":{"Definitions":[],"Condition":{"type":0,"Operator":0,"Conditions":[{"type":6,"Positions":[1],"Condition":{"type":3,"Id":674,"Remodel":0}},{"type":3,"Id":485,"Remodel":0},{"type":3,"Id":25,"Remodel":0}]}}},
 	{"QuestId":1170,"Tasks":[{"type":7,"Id":10,"Count":12},{"type":7,"Id":40,"Count":4},{"type":7,"Id":66,"Count":8}],"Conditions":{"Definitions":[],"Condition":{"type":6,"Positions":[1],"Condition":{"type":3,"Id":119,"Remodel":1}}}},
 	{"QuestId":1172,"Tasks":[{"type":7,"Id":14,"Count":10}],"Conditions":{"Definitions":[]}},
-	 {"QuestId":1163,"Tasks":[{"type":7,"Id":9,"Count":2},{"type":7,"Id":10,"Count":8},{"type":7,"Id":21,"Count":6},{"type":7,"Id":201,"Count":4}],"Conditions":{"Definitions":[]}}
+	 {"QuestId":1163,"Tasks":[{"type":7,"Id":9,"Count":2},{"type":7,"Id":10,"Count":8},{"type":7,"Id":21,"Count":6},{"type":7,"Id":201,"Count":4}],"Conditions":{"Definitions":[]}},
+	 {"QuestId":1129,"Tasks":[{"type":7,"Id":9,"Count":2},{"type":7,"Id":10,"Count":8},{"type":7,"Id":21,"Count":6},{"type":7,"Id":201,"Count":4}],"Conditions":{"Definitions":[]}}
 	
 ]
