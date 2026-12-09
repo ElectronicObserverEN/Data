@@ -1,4 +1,4 @@
-﻿{
+{
   "bld_date": "2026/12/05 16:00:00",
   "ver": "5.4.4",
   "note": "Check github for release notes: https://github.com/ElectronicObserverEN/ElectronicObserver/releases",
@@ -7,14 +7,15 @@
   "hash": "29B4F30FE0F41BCFD3B753E79B2273DFBAC6610A14BC48670A6AD172633174FC",
   "nodes": 20071527,
   "QuestTrackers": 578,
+  "QuestTrackers2": 0,
   "Locks": 95,
   "FitBonuses": 44,
   "EquipmentUpgrades": 768,
-  "kancolle_mt": "2026/11/24 11:00:00",
-  "event_state": 0,
-  "MaintInfoLink": "https://twitter.com/KanColle_STAFF/status/2123434814997238135",
-  "MaintStart": "2026/11/24 11:00:00",
-  "MaintEnd": "2026/11/24 20:30:00",
-  "MaintEventState": 0,
+  "kancolle_mt": "2026/12/18 11:00:00",
+  "event_state": 3,
+  "MaintInfoLink": "https://x.com/KanColle_STAFF/status/2130597251659804941",
+  "MaintStart": "2026/12/18 11:00:00",
+  "MaintEnd": "2026/12/18 20:00:00",
+  "MaintEventState": 3,
   "QuestsMetadata": 165
 }
