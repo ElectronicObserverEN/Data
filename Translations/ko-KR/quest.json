@@ -1,5 +1,5 @@
 ﻿{
-  "version": "21030862",
+  "version": "21030863",
   "101": {
     "code": "A1",
     "name_jp": "はじめての「編成」！",
@@ -3905,6 +3905,13 @@
     "name": "분전! 정예 「제15구축대」 제1소대",
     "desc_jp": "第十五駆逐隊任務：「親潮改二」及び「黒潮改二」を配備した艦隊で、南西諸島海域沖ノ島海域、<br>南方海域サーモン海域、南西海域タウイタウイ泊地沖深部へ反復出撃。敵艦隊を捕捉撃滅せよ！",
     "desc": "제15구축대 임무: 「오야시오 개2」 및 「쿠로시오 개2」를 배비한 함대로 남서제도 해역 오키노시마 해역, 남방 해역 서먼 해역, 남서 해역 타위타위 정박지 앞바다 심부에 반복 출격. 적 함대를 포착 격멸하라!"
+  },
+  "962": {
+    "code": "2612 B1",
+    "name_jp": "【Xmas限定】Xmas健康偵察隊、抜錨です！",
+    "name": "[Xmas Limited] Xmas Health Recon Squad, Weigh Anchor!",
+    "desc_jp": "「萩風」「陽炎」「親潮」「初風」「潮」「曙」「夕雲」「早波」「浜波」「瑞穂」「平安丸」「日枝丸」<br>「迅鯨」「長鯨」「霰」「狭霧」4隻以上を含む艦隊で南西諸島沖、製油所地帯沿岸をXmas健康反復偵察！",
+    "desc": "Organize a fleet with four of Hagikaze, Kagerou, Oyashio, Hatsukaze, Ushio, Akebono, Yuugumo, Hayanami, Hamanami, Mizuho, Heian Maru, Hie Maru, Jingei, Chougei, Arare or Sagiri in your fleet and score an S rank at the boss nodes on 1-2 and 1-3 four times each"
   },
   "966": {
     "code": "B175",

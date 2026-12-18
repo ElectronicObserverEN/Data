@@ -274,5 +274,11 @@
     "name": "Saury 2026",
     "added_update_id": 99,
     "removed_update_id": 100
+  },
+  {
+    "id": 49,
+    "name": "Xmas 2026",
+    "added_update_id": 100,
+    "removed_update_id": null
   }
 ]
