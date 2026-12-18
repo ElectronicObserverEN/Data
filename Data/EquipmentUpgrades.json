@@ -3558,6 +3558,17 @@
               3,
               1
             ]
+          },
+          {
+            "ship_ids": [
+              46,
+              757,
+              246
+            ],
+            "days": [
+              5,
+              6
+            ]
           }
         ],
         "costs": {
@@ -10686,6 +10697,14 @@
               2,
               3
             ]
+          },
+          {
+            "ship_ids": [
+              757
+            ],
+            "days": [
+              6
+            ]
           }
         ],
         "costs": {
@@ -14690,7 +14709,8 @@
           {
             "ship_ids": [
               127,
-              399
+              399,
+              754
             ],
             "days": [
               0,
@@ -17379,6 +17399,15 @@
               4,
               5
             ]
+          },
+          {
+            "ship_ids": [
+              754
+            ],
+            "days": [
+              5,
+              6
+            ]
           }
         ],
         "costs": {
@@ -17441,6 +17470,7 @@
     ],
     "upgrade_for": [
       211,
+      214,
       519
     ]
   },
@@ -17614,6 +17644,55 @@
       95,
       383
     ]
+  },
+  {
+    "eq_id": 214,
+    "max_upg_lvl": 4,
+    "improvement": [
+      {
+        "convert": null,
+        "helpers": [
+          {
+            "ship_ids": [
+              754
+            ],
+            "days": [
+              5,
+              6
+            ]
+          }
+        ],
+        "costs": {
+          "fuel": 100,
+          "ammo": 320,
+          "steel": 120,
+          "baux": 120,
+          "p1": {
+            "devmats": 12,
+            "devmats_sli": 14,
+            "screws": 8,
+            "screws_sli": 9,
+            "equips": [
+              {
+                "id": 210,
+                "eq_count": 2
+              }
+            ],
+            "consumable": []
+          },
+          "p2": {
+            "devmats": 0,
+            "devmats_sli": 0,
+            "screws": 0,
+            "screws_sli": 0,
+            "equips": [],
+            "consumable": []
+          }
+        }
+      }
+    ],
+    "convert_to": [],
+    "upgrade_for": []
   },
   {
     "eq_id": 215,
@@ -20776,6 +20855,31 @@
               3,
               4
             ]
+          },
+          {
+            "ship_ids": [
+              980
+            ],
+            "days": [
+              5,
+              6
+            ]
+          },
+          {
+            "ship_ids": [
+              755
+            ],
+            "days": [
+              5
+            ]
+          },
+          {
+            "ship_ids": [
+              756
+            ],
+            "days": [
+              5
+            ]
           }
         ],
         "costs": {
@@ -22216,6 +22320,31 @@
             "days": [
               5,
               6
+            ]
+          },
+          {
+            "ship_ids": [
+              980
+            ],
+            "days": [
+              5,
+              6
+            ]
+          },
+          {
+            "ship_ids": [
+              755
+            ],
+            "days": [
+              5
+            ]
+          },
+          {
+            "ship_ids": [
+              756
+            ],
+            "days": [
+              5
             ]
           }
         ],
@@ -23987,8 +24116,6 @@
               1040
             ],
             "days": [
-              5,
-              6,
               0,
               1,
               2,
@@ -34993,6 +35120,50 @@
               ]
             }
           ]
+        }
+      }
+    ],
+    "convert_to": [],
+    "upgrade_for": []
+  },
+  {
+    "eq_id": 577,
+    "max_upg_lvl": 4,
+    "improvement": [
+      {
+        "convert": null,
+        "helpers": [
+          {
+            "ship_ids": [
+              1040
+            ],
+            "days": [
+              5,
+              6
+            ]
+          }
+        ],
+        "costs": {
+          "fuel": 200,
+          "ammo": 360,
+          "steel": 240,
+          "baux": 200,
+          "p1": {
+            "devmats": 15,
+            "devmats_sli": 12,
+            "screws": 0,
+            "screws_sli": 0,
+            "equips": [],
+            "consumable": []
+          },
+          "p2": {
+            "devmats": 0,
+            "devmats_sli": 0,
+            "screws": 0,
+            "screws_sli": 0,
+            "equips": [],
+            "consumable": []
+          }
         }
       }
     ],

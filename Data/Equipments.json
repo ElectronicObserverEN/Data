@@ -1360,6 +1360,7 @@
   },
   {
     "id": 2056,
+    "max_upg": 4,
     "api_id": 214,
     "name_jp": "熟練聴音員+後期型艦首魚雷(6門)",
     "name_en": "Skilled Sonar Personnel+Late Model Bow Torpedo (6 tubes)"
@@ -4075,7 +4076,8 @@
     "id": 2505,
     "api_id": 522,
     "name_jp": "零式小型水上機",
-    "name_en": "Type 0 Small Reconnaissance Seaplane"
+    "name_en": "Type 0 Small Reconnaissance Seaplane",
+    "development": true
   },
   {
     "id": 2506,
@@ -4478,6 +4480,7 @@
   },
   {
     "id": 2573,
+    "max_upg": 4,
     "api_id": 577,
     "name_jp": "61cm四連装(酸素)魚雷五型改三",
     "name_en": "61cm Quadruple (Oxygen) Torpedo Mount Model 5 Kai San"
