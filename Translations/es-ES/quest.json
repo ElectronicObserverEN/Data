@@ -1,5 +1,5 @@
 ﻿{
-  "version": "21030833",
+  "version": "21030834",
   "101": {
     "code": "A1",
     "name_jp": "はじめての「編成」！",
@@ -1757,13 +1757,6 @@
     "desc_jp": "駆逐隊演習：第十六駆逐隊「天津風」「雪風」「時津風」「初風」のうち2隻以上を含む演習艦隊を編成。<br>同演習艦隊で本日中に演習【S判定】勝利3回以上を達成せよ！\u3000いい風きてる？十六駆、演習開始！",
     "desc": "Organize a fleet with at least two members of Yukikaze, Tokitsukaze, Hatsukaze and Amatsukaze in your fleet and score S rank three times in PvP"
   },
-  "369": {
-    "code": "2611 Cw3",
-    "name_jp": "【鎮守府秋刀魚祭り】秋刀魚塩焼き演習！",
-    "name": "[Naval Base Saury Festival] Salt-grilled Saury Exercises!",
-    "desc_jp": "第七駆逐隊と「夕立改二」「時雨改二/改三」「秋月」「初月」「敷波」「磯風」「祥鳳」「大泊」「平安丸」<br>「Béarn」「Vautour」「Mogador」の4隻以上を含む艦隊で、本日中に演習【A判定】以上を4回達成せよ！",
-    "desc": "Organize a fleet with 4 of Oboro, Akebono, Sazanami, Ushio, Yuudachi Kai Ni, Shigure Kai Ni+, Akizuki, Hatsuzuki, Shikinami, Isokaze, Shouhou, Ootomari, Heian Maru, Béarn, Vautour or Mogador in your fleet and score A rank four times in PvP"
-  },
   "371": {
     "code": "Cy12",
     "name_jp": "春です！「春雨」、演習しますっ！",
@@ -3381,27 +3374,6 @@
     "desc_jp": "出撃任務：「Saratoga Mk.II」を旗艦とした第一艦隊を KW環礁沖海域に展開、敵機動部隊を迎撃！<br>「空母機動部隊迎撃戦」を見事成功させよ！\u3000夜戦作戦空母、抜錨！\u3000前線に出撃せよ！",
     "desc": "Sortie Saratoga Mk.II as flagship to [W6-5]. S-rank the boss nodes."
   },
-  "866": {
-    "code": "2611 B1",
-    "name_jp": "秋刀魚漁：鎮守府秋刀魚祭り、二航戦出ます！",
-    "name": "Saury Fishing: Naval Base Saury Festival - CarDiv 2 Is Heading Out!",
-    "desc_jp": "【秋刀魚漁】よしっ！我、これより秋刀魚漁の指揮を執る！駆逐艦たち、探照灯や熟練見張員の準備はいい？<br>じゃ、いきますか！二航戦、抜錨！短期間で、新鮮な「秋刀魚」を8尾獲得する！楽勝よ！多聞丸、見ててっ！",
-    "desc": "Have 8 Saury in the inventory."
-  },
-  "867": {
-    "code": "2611 B2",
-    "name_jp": "秋刀魚漁：こんな量じゃ、多聞丸に怒られちゃうなぁ！",
-    "name": "Saury Fishing: With a Haul This Size, Tamon-maru Is Sure to Scold Me!",
-    "desc_jp": "【秋刀魚漁】え？こんな水揚げじゃ、美味いけど量が足りないって多聞丸に怒られちゃうなあ！仕方ない……<br>まだまだいくから！新鮮「秋刀魚」を16尾獲得します！飛龍、海に在り！駆逐艦たちも頑張って！やるぞぉ！",
-    "desc": "Have 16 Saury in the inventory."
-  },
-  "868": {
-    "code": "2611 B3",
-    "name_jp": "秋刀魚漁：どんな逆境でも、大漁にしてみせます！",
-    "name": "Saury Fishing: No Matter How Tough the Odds, We'll Make Sure We Bring In a Massive Catch!",
-    "desc_jp": "【秋刀魚漁】はぁはぁ……流石に今年は少し不漁って訳ね、でも関係ない！この飛龍が秋刀魚漁の指揮を執る<br>限り、どんな逆境だろうが不漁だろうが、大漁にしてみせますっ！艦隊出漁！27尾獲得せよっ！フィナーレ！",
-    "desc": "Have 27 Saury in the inventory."
-  },
   "869": {
     "code": "B107",
     "name_jp": "補給線の安全を確保せよ！",
@@ -4361,13 +4333,6 @@
     "desc_jp": "旗艦「神州丸」の第一装備スロットに最大改修「大発動艇(八九式中戦車＆陸戦隊)」を搭載。<br>「7.7mm機銃」「大発動艇」各x2廃棄。高速建造材x8、開発資材x10、鋼材800を準備せよ！",
     "desc": "Have your secretary flagship Shinshuu Maru equip a maxed modified Daihatsu Landing Craft (Type 89 Medium Tank & Landing Force) in the first slot and then proceed to scrap 2 7.7mm Machine Gun, 2 Daihatsu and have 8 Instant Construction Materials, 10 Development Mateirals, and 800 steel (All resources and Materials will be consumed upon completion)"
   },
-  "1110": {
-    "code": "2611 F1",
-    "name_jp": "秋刀魚祭り【拡張任務】新秋刀魚を美味しく料理！",
-    "name": "Saury Festival [Extra Operation] Prepare Delicious Meal Using Fresh Saury!",
-    "desc_jp": "旗艦「野埼(南海)」またはケッコン済の「長波」を配備。「戦闘糧食」(★+4以上)を第1スロに装備。<br>「熟練見張員」x4廃棄。水揚げ「秋刀魚」8尾、高速建造材x8、開発資材x32を準備せよ！",
-    "desc": "Have Nankai or Lv100+ Naganami as Secretary equip ★4+ Combat Ration in her 1st slot and then proceed to scrap 4x Skilled Lookouts and have 8x Saury, 8x Instant Construction Materials and 32x Development Materials (All resources and Materials will be consumed upon completion)"
-  },
   "1111": {
     "code": "F105",
     "name_jp": "精鋭「一式陸攻」隊の編成",
@@ -4542,13 +4507,6 @@
     "name": "\"Kirishima Kai Ni C\" Arsenal Remodel Quest",
     "desc_jp": "旗艦「霧島改二丙」第一スロに「35.6cm連装砲改二」(★+8以上)装備。「35.6cm連装砲」x8を<br>廃棄。「35.6cm連装砲改」x1、新型砲熕兵装資材x2、鋼材7,800、新型兵装資材x2準備！",
     "desc": "Have your secretary flagship Kirishima Kai Ni C equip a ★+8 35.6cm Twin Gun Mount Kai Ni in the first slot and then proceed to scrap 8x 35.6cm Twin Gun and have 1x 35.6cm Twin Gun Mount Kai, 2x New Model Gun Mount Improvement Material, 2x New Model Armament Material and 7800x steel (All resources and Materials will be consumed upon completion)"
-  },
-  "1144": {
-    "code": "2611 F2",
-    "name_jp": "超秋刀魚祭り【局戦震電持ち専用】特別拡張任務",
-    "name": "Super Saury Festival [Exclusive to Shinden Interceptor Owners] Special Extra Quest",
-    "desc_jp": "「試製 震電(局地戦闘機)」(★+8以上)を用意。「飛龍改二/改三」を旗艦で、「零式艦戦52型」x4廃棄。<br>「秋刀魚」20尾、「紫電改二」x2、新型航空兵装資材x2、開発資材x60、工廠資源x2をそれぞれ準備せよ！",
-    "desc": "Have Hiryuu Kai Ni+ as secretary flagship and then proceed to scrap 4x Type 0 Fighter Model 52 and have 1x ★+8 Prototype Shinden (Land-based Fighter), 20x Saury, 2x Shiden Kai 2, 2x New Model Aerial Armament Materials, 2x Arsenal Resources and 60x Development Materials (All resources and Materials will be consumed upon completion)"
   },
   "1145": {
     "code": "F129",
