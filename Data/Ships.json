@@ -15856,5 +15856,50 @@
     "ShipClassId": 1475,
     "ShipClassApiId": 13,
     "IsFriendly": true
+  },
+  {
+    "Id": 1982,
+    "NameEN": "I-58 Kai Shou",
+    "NameJP": "伊58改哨",
+    "ApiId": 754,
+    "ShipClassId": 1495,
+    "ShipClassApiId": 36,
+    "IsFriendly": true
+  },
+  {
+    "Id": 1983,
+    "NameEN": "Arashi Kai Shuu",
+    "NameJP": "嵐改襲",
+    "ApiId": 755,
+    "ShipClassId": 1463,
+    "ShipClassApiId": 30,
+    "IsFriendly": true
+  },
+  {
+    "Id": 1984,
+    "NameEN": "Hagikaze Kai Tei",
+    "NameJP": "萩風改偵",
+    "ApiId": 756,
+    "ShipClassId": 1463,
+    "ShipClassApiId": 30,
+    "IsFriendly": true
+  },
+  {
+    "Id": 1985,
+    "NameEN": "Samidare Kai Ho",
+    "NameJP": "五月雨改補",
+    "ApiId": 757,
+    "ShipClassId": 1469,
+    "ShipClassApiId": 23,
+    "IsFriendly": true
+  },
+  {
+    "Id": 1986,
+    "NameEN": "Tokitsukaze Kai Ni",
+    "NameJP": "時津風改二",
+    "ApiId": 980,
+    "ShipClassId": 1463,
+    "ShipClassApiId": 30,
+    "IsFriendly": true
   }
 ]
