@@ -1,5 +1,5 @@
 ﻿{
-  "version": "21030327",
+  "version": "21030328",
   "equiptype": {
     "小口径主砲": "소구경주포",
     "中口径主砲": "중구경주포",
@@ -791,8 +791,8 @@
     "SB2U-2": "SB2U-2",
     "深海28.3cm L/52 三連装砲": "심해 28.3cm L/52 삼연장포",
     "深海20.3cm SHS連装砲": "심해 20.3cm SHS 연장포",
-    "13.8cm単装砲 Modèle 1927": "13.8cm Single Gun Mount Modèle 1927",
-    "55cm三連装魚雷 Modèle 1924": "55cm Triple Torpedo Mount Modèle 1924",
+    "13.8cm単装砲 Modèle 1927": "13.8cm 단장포 Modèle 1927",
+    "55cm三連装魚雷 Modèle 1924": "55cm 삼연장어뢰 Modèle 1924",
     "55cm複合配置五連装魚雷 Modèle 1932": "55cm 복합배치 오연장어뢰 Modèle 1932",
     "20.3cm/50 連装砲 Modèle 1931": "20.3cm/50 연장포 Modèle 1931",
     "20.3cm/50 連装砲改(SHS改良弾)": "20.3cm/50 연장포 改 (SHS 개량탄)",
