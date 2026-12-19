@@ -13948,5 +13948,20 @@
     "tracker": "",
     "trackerV2": "{\"QuestId\":964,\"Tasks\":[{\"type\":1,\"Map\":{\"AreaId\":1,\"InfoId\":5,\"Display\":\"1-5\"},\"Rank\":6,\"Count\":3},{\"type\":1,\"Map\":{\"AreaId\":2,\"InfoId\":1,\"Display\":\"2-1\"},\"Rank\":6,\"Count\":3}],\"Conditions\":{\"Definitions\":[{\"Name\":\"A\",\"Condition\":{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":3,\"Id\":998,\"Remodel\":0},{\"type\":3,\"Id\":999,\"Remodel\":0},{\"type\":3,\"Id\":1053,\"Remodel\":0},{\"type\":3,\"Id\":570,\"Remodel\":0},{\"type\":3,\"Id\":565,\"Remodel\":0},{\"type\":3,\"Id\":531,\"Remodel\":0},{\"type\":3,\"Id\":524,\"Remodel\":0},{\"type\":3,\"Id\":413,\"Remodel\":0},{\"type\":3,\"Id\":414,\"Remodel\":0},{\"type\":3,\"Id\":996,\"Remodel\":0},{\"type\":5,\"ShipClass\":104}]}}],\"Condition\":{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":7,\"Count\":2,\"Operator\":0,\"Condition\":{\"type\":2,\"Reference\":\"A\"}},{\"type\":6,\"Positions\":[1],\"Condition\":{\"type\":2,\"Reference\":\"A\"}}]}}}",
     "progressResetType": null
+  },
+  {
+    "id": 952,
+    "api_id": 965,
+    "code": "2612 B4",
+    "name_jp": "【拡張作戦】Xmas機動部隊、縦横無尽！",
+    "name_en": "[Extra Operation] Xmas Task Force, Unstoppable!",
+    "desc_jp": "「Béarn」「Ranger」「Langley」「翔鶴」「瑞鶴」「Commandant Teste」「Johnston」を旗艦含む<br>3隻以上を配備した艦隊で、沖ノ島沖、北方AL海域、カレー洋リランカ島沖に展開！敵戦力を反復制圧せよ！",
+    "desc_en": "Organize a fleet with three of Béarn, Ranger, Langley, Shoukaku, Zuikaku, Commandant Teste or Johnston with one as flagship in your fleet and score an S rank at the boss nodes on 2-5, 3-5 and 4-5 twice each",
+    "added_update_id": 100,
+    "removed_update_id": null,
+    "season_id": 49,
+    "tracker": "",
+    "trackerV2": "{\"QuestId\":965,\"Tasks\":[{\"type\":1,\"Map\":{\"AreaId\":2,\"InfoId\":5,\"Display\":\"2-5\"},\"Rank\":6,\"Count\":2},{\"type\":1,\"Map\":{\"AreaId\":3,\"InfoId\":5,\"Display\":\"3-5\"},\"Rank\":6,\"Count\":2},{\"type\":1,\"Map\":{\"AreaId\":4,\"InfoId\":5,\"Display\":\"4-5\"},\"Rank\":6,\"Count\":2}],\"Conditions\":{\"Definitions\":[{\"Name\":\"A\",\"Condition\":{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":3,\"Id\":1055,\"Remodel\":0},{\"type\":3,\"Id\":931,\"Remodel\":0},{\"type\":3,\"Id\":925,\"Remodel\":0},{\"type\":3,\"Id\":110,\"Remodel\":0},{\"type\":3,\"Id\":111,\"Remodel\":0},{\"type\":3,\"Id\":491,\"Remodel\":0},{\"type\":3,\"Id\":562,\"Remodel\":0}]}}],\"Condition\":{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":7,\"Count\":3,\"Operator\":0,\"Condition\":{\"type\":2,\"Reference\":\"A\"}},{\"type\":6,\"Positions\":[1],\"Condition\":{\"type\":2,\"Reference\":\"A\"}}]}}}",
+    "progressResetType": null
   }
 ]
