@@ -1,5 +1,5 @@
 ﻿{
-  "version": "21030867",
+  "version": "21030868",
   "101": {
     "code": "A1",
     "name_jp": "はじめての「編成」！",
@@ -1798,20 +1798,6 @@
     "name": "「제2구축대(후기 편성)」, 숙련도 향상!",
     "desc_jp": "【後期二駆演習】「早霜」「秋霜」「清霜」の1隻を旗艦、僚艦に「早霜」「秋霜」「清霜」「朝霜」2隻を<br>含む後期編成の夕雲型第二駆逐隊を含む艦隊で、本日中に演習【S判定】勝利4回以上を達成せよ！",
     "desc": "【후기2구연습】 「하야시모」 「아키시모」 「키요시모」 중 1척을 기함으로 하고, 요함에 「하야시모」 「아키시모」 「키요시모」 「아사시모」 2척을 포함한 후기 편성의 유구모형 제2구축대를 포함한 함대로, 오늘 중에 연습 【S판정】 승리 4회 이상을 달성하라!"
-  },
-  "381": {
-    "code": "2611 Cw1",
-    "name_jp": "【期間限定任務】秋月型演習任務2026",
-    "name": "[Limited Time Quest] Akizuki-class Exercise Quest 2026",
-    "desc_jp": "【期間限定演習】秋月型または「秋雲」「秋霜」「秋津洲」の計3隻以上を含む演習艦隊を編成。<br>同艦隊で本日中に演習【A判定】勝利3回以上を達成せよ！秋月型駆逐艦他、この秋も、演習始めっ！",
-    "desc": "Organize a fleet with 3 of Akizuki-class, Akigumo, Akishimo or Akitsushima in your fleet and score A rank three times in PvP"
-  },
-  "386": {
-    "code": "2611 Cw2",
-    "name_jp": "【期間限定任務】秋刀魚祭り準備演習！",
-    "name": "[Limited Time Quest] Saury Festival Preparation Exercises!",
-    "desc_jp": "【秋刀魚祭り準備演習】「曙」「天霧」「村雨」「大潮」「熊野丸」「山汐丸」「第四号海防艦」「Ranger」<br>「Heywood L.E.」の旗艦を含む計4隻以上の艦隊で、本日中に演習【S判定】勝利3回以上を達成せよ！",
-    "desc": "Organize a fleet with 4 of Akebono, Amagiri, Murasame, Ooshio, Kumano Maru, Yamashio Maru, Shimane Maru, Béarn, Sagiri, Yuudachi Kai Ni or Shikinami with one as flagship in your fleet and score S rank three times in PvP"
   },
   "401": {
     "code": "D1",
