@@ -143,7 +143,7 @@
 	{"QuestId":1115,"Tasks":[{"type":8,"Category":3,"Count":3},{"type":8,"Category":4,"Count":3},{"type":8,"Category":10,"Count":3}],"Conditions":{"Definitions":[]}},
 	{"QuestId":1116,"Tasks":[{"type":8,"Category":10,"Count":3},{"type":8,"Category":11,"Count":3},{"type":8,"Category":21,"Count":3}],"Conditions":{"Definitions":[]}},
 	{"QuestId":1120,"Tasks":[{"type":8,"Category":6,"Count":4},{"type":8,"Category":7,"Count":4},{"type":8,"Category":8,"Count":4}],"Conditions":{"Definitions":[]}},
-	{"QuestId":1121,"Tasks":[{"type":8,"Category":1,"Count":12},{"type":8,"Category":2,"Count":12},{"type":8,"Category":11,"Count":12}],"Conditions":{"Definitions":[]}},
+	{"QuestId":1121,"Tasks":[{"type":8,"Category":1,"Count":12},{"type":8,"Category":2,"Count":12},{"type":8,"Category":10,"Count":12}],"Conditions":{"Definitions":[]}},
 	{"QuestId":1123,"Tasks":[{"type":7,"Id":82,"Count":2}],"Conditions":{"Definitions":[]}},
 	{"QuestId":1130,"Tasks":[{"type":8,"Category":21,"Count":3},{"type":10,"IconType":19,"Count":3},{"type":10,"IconType":23,"Count":3}],"Conditions":{"Definitions":[]}},
 	{"QuestId":1131,"Tasks":[{"type":8,"Category":1,"Count":18},{"type":8,"Category":2,"Count":12},{"type":8,"Category":15,"Count":6}],"Conditions":{"Definitions":[]}},
