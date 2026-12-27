@@ -1,5 +1,5 @@
 ﻿{
-  "version": "21030852",
+  "version": "21030853",
   "101": {
     "code": "A1",
     "name_jp": "はじめての「編成」！",
@@ -4536,6 +4536,13 @@
     "desc_jp": "【拡張大掃除及び1号特別資源輸出】「艦上爆撃機」「艦上攻撃機」x各9、「魚雷」装備x18廃棄。<br>「三式爆雷投射機」x6、「家具箱(中)」x26、鋼材2,026を準備！1号特別資源輸出を実施せよ！",
     "desc": "Proceed to scrap 9x Carrier based Dive Bomber, 9x Carrier Based Torpedo Bomber and 18x Torpedo and have 6x Type 3 Depth Charge Projector, 26x Furniture Box (Medium) and 2026 steel (All resources and Materials will be consumed upon completion)"
   },
+  "1147": {
+    "code": "2612 F3",
+    "name_jp": "【年末年始】拡張大掃除&特別資源輸出-II",
+    "name": "[End of Year] Major Cleanup & Special Resource Export - II",
+    "desc_jp": "【拡張大掃除及び2号特別資源輸出】「大口径主砲」x8、「中口径主砲」x16、「水偵」x20を廃棄。<br>「13号対空電探」x6、「22号対水上電探」x6、弾薬2,026を準備！2号特別資源輸出を拡大せよ！",
+    "desc": "Proceed to scrap 8x Large Caliber Main Gun, 16x Medium Caliber Main Gun and 20x Reconnaissance Seaplane and have 6x Type 13 Air Radar, 6x Type 22 Surface Radar and 2026 ammo (All resources and Materials will be consumed upon completion)"
+  },
   "1148": {
     "code": "F130",
     "name_jp": "【対空兵装の拡充】94式高射装置の増加配備",
@@ -4654,5 +4661,12 @@
     "name": "[Torpedo Armament Enhancement Arsenal Quest] Strengthening Night-Battle Assault Equipment [I]",
     "desc_jp": "旗艦第一及び第二装備スロに「61cm五連装(酸素)魚雷(★不問)」、同第三スロに「61cm四連装(酸素)魚雷<br>(★max)」装備して「61cm四連装魚雷」x10を廃棄。開発資材x60、新型兵装資材x2、工廠資源x2を準備！",
     "desc": "Have your secretary flagship equip 2x 61cm Quintuple (Oxygen) Torpedo Mount in her 1st and 2nd slots and a ★max 61cm Quadruple (Oxygen) Torpedo Mount in her 3rd slot and then proceed to scrap 10x 61cm Quadruple Torpedo Mount and have 2x New Model Armament Materials, 2x Arsenal Resources and 60x Development Materials (All resources and Materials will be consumed upon completion)"
+  },
+  "1173": {
+    "code": "F145",
+    "name_jp": "【雷装強化工廠任務】夜戦突撃装備の強化【II】",
+    "name": "[Torpedo Armament Enhancement Arsenal Quest] Strengthening Night-Battle Assault Equipment [II]",
+    "desc_jp": "旗艦「吹雪改三護(六式)」第一装備スロに「61cm四連装(酸素)魚雷後期型」(★max)を装備、<br>「61cm四連装(無印/酸素)魚雷」x各8廃棄。開発資材x88、新型兵装資材x4、工廠資源x4を準備！",
+    "desc": "Have your secretary flagship Fubuki Kai San Go (Type 6) equip a ★max 61cm Quadruple (Oxygen) Torpedo Mount Late Model in the first slot and then proceed to scrap 8x 61cm Quadruple Torpedo Mount and 8x 61cm Quadruple (Oxygen) Torpedo Mount and have 88x Development Material, 4x New Model Armament Material and 4x Arsenal Resource (All resources and Materials will be consumed upon completion)"
   }
 }
