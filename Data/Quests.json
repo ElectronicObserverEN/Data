@@ -13991,7 +13991,7 @@
     "removed_update_id": null,
     "season_id": 50,
     "tracker": "",
-    "trackerV2": "{\"QuestId\":1121,\"Tasks\":[{\"type\":8,\"Category\":1,\"Count\":12},{\"type\":8,\"Category\":2,\"Count\":12},{\"type\":8,\"Category\":11,\"Count\":12}],\"Conditions\":{\"Definitions\":[]}}",
+    "trackerV2": "{\"QuestId\":1121,\"Tasks\":[{\"type\":8,\"Category\":1,\"Count\":12},{\"type\":8,\"Category\":2,\"Count\":12},{\"type\":8,\"Category\":10,\"Count\":12}],\"Conditions\":{\"Definitions\":[]}}",
     "progressResetType": null
   }
 ]
