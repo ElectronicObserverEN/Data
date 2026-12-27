@@ -280,5 +280,11 @@
     "name": "Xmas 2026",
     "added_update_id": 100,
     "removed_update_id": 101
+  },
+  {
+    "id": 50,
+    "name": "NY Holidays 2026",
+    "added_update_id": 101,
+    "removed_update_id": null
   }
 ]

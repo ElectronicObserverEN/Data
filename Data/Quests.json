@@ -13963,5 +13963,35 @@
     "tracker": "",
     "trackerV2": "{\"QuestId\":965,\"Tasks\":[{\"type\":1,\"Map\":{\"AreaId\":2,\"InfoId\":5,\"Display\":\"2-5\"},\"Rank\":6,\"Count\":2},{\"type\":1,\"Map\":{\"AreaId\":3,\"InfoId\":5,\"Display\":\"3-5\"},\"Rank\":6,\"Count\":2},{\"type\":1,\"Map\":{\"AreaId\":4,\"InfoId\":5,\"Display\":\"4-5\"},\"Rank\":6,\"Count\":2}],\"Conditions\":{\"Definitions\":[{\"Name\":\"A\",\"Condition\":{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":3,\"Id\":1055,\"Remodel\":0},{\"type\":3,\"Id\":931,\"Remodel\":0},{\"type\":3,\"Id\":925,\"Remodel\":0},{\"type\":3,\"Id\":110,\"Remodel\":0},{\"type\":3,\"Id\":111,\"Remodel\":0},{\"type\":3,\"Id\":491,\"Remodel\":0},{\"type\":3,\"Id\":562,\"Remodel\":0}]}}],\"Condition\":{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":7,\"Count\":3,\"Operator\":0,\"Condition\":{\"type\":2,\"Reference\":\"A\"}},{\"type\":6,\"Positions\":[1],\"Condition\":{\"type\":2,\"Reference\":\"A\"}}]}}}",
     "progressResetType": null
+  },
+  {
+    "id": 953,
+    "api_id": 361,
+    "code": "361",
+    "name_jp": "【年末年始】海上護衛部隊 特別演習！",
+    "name_en": "【年末年始】海上護衛部隊 特別演習！",
+    "desc_jp": "【年末年始特別演習】第一艦隊旗艦第1及び第2スロに「応急修理要員」を装備。軽空母級1隻+駆逐艦<br>4隻以上または海防艦2隻以上を含む海上護衛演習を実施、本日中に【A判定】勝利を4回以上達成せよ！",
+    "desc_en": "【年末年始特別演習】第一艦隊旗艦第1及び第2スロに「応急修理要員」を装備。軽空母級1隻+駆逐艦<br>4隻以上または海防艦2隻以上を含む海上護衛演習を実施、本日中に【A判定】勝利を4回以上達成せよ！",
+    "added_update_id": null,
+    "removed_update_id": null,
+    "season_id": null,
+    "tracker": "",
+    "trackerV2": "",
+    "progressResetType": null
+  },
+  {
+    "id": 954,
+    "api_id": 1121,
+    "code": "1121",
+    "name_jp": "【年末年始】鎮守府大掃除！良いお年を！",
+    "name_en": "【年末年始】鎮守府大掃除！良いお年を！",
+    "desc_jp": "【年末年始鎮守府大掃除】「小口径主砲」「中口径主砲」「水上偵察機」x各12を廃棄。<br>「九六式艦戦」x8、「九四式爆雷投射機」x6、燃料2,026を準備、提督の皆さん、よいお年を！",
+    "desc_en": "【年末年始鎮守府大掃除】「小口径主砲」「中口径主砲」「水上偵察機」x各12を廃棄。<br>「九六式艦戦」x8、「九四式爆雷投射機」x6、燃料2,026を準備、提督の皆さん、よいお年を！",
+    "added_update_id": null,
+    "removed_update_id": null,
+    "season_id": null,
+    "tracker": "",
+    "trackerV2": "",
+    "progressResetType": null
   }
 ]
