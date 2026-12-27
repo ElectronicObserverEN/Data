@@ -1835,7 +1835,8 @@
       283,
       286,
       314,
-      457
+      457,
+      577
     ]
   },
   {
@@ -35209,10 +35210,15 @@
           "baux": 200,
           "p1": {
             "devmats": 15,
-            "devmats_sli": 12,
-            "screws": 0,
-            "screws_sli": 0,
-            "equips": [],
+            "devmats_sli": 16,
+            "screws": 12,
+            "screws_sli": 14,
+            "equips": [
+              {
+                "id": 15,
+                "eq_count": 4
+              }
+            ],
             "consumable": []
           },
           "p2": {
