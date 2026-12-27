@@ -1,5 +1,5 @@
 ﻿{
-  "version": "21030847",
+  "version": "21030848",
   "101": {
     "code": "A1",
     "name_jp": "はじめての「編成」！",
@@ -1721,6 +1721,13 @@
     "name": "第一线航空母舰「凤翔改二」，演习开始！",
     "desc_jp": "改装を完了した航空母艦「鳳翔改二」または同戦力投射母艦「鳳翔改二戦」を旗艦、そして<br>駆逐艦3隻以上を含む演習艦隊を編成！本日中に【S判定】勝利を5回以上達成せよ！",
     "desc": "以「凤翔改二」或「凤翔改二战」为旗舰，并编入3艘驱逐舰，于今日内在演习中达成5次以上【S判定】胜利！"
+  },
+  "361": {
+    "code": "361",
+    "name_jp": "【年末年始】海上護衛部隊 特別演習！",
+    "name": "[New Year's Holiday] Maritime Escort Force Special Exercise!",
+    "desc_jp": "【年末年始特別演習】第一艦隊旗艦第1及び第2スロに「応急修理要員」を装備。軽空母級1隻+駆逐艦<br>4隻以上または海防艦2隻以上を含む海上護衛演習を実施、本日中に【A判定】勝利を4回以上達成せよ！",
+    "desc": "Organize a fleet with a CVL and 4 DD or a fleet with 2 DE with the flagship equiped with Emergency Repair Personnel in first and second slots and score A rank four times in PvP"
   },
   "362": {
     "code": "Cy10",
@@ -4388,6 +4395,13 @@
     "name": "【机种整理统合】新型战斗机的量产计划",
     "desc_jp": "「艦上戦闘機」「艦上爆撃機」「艦上攻撃機」各x4を廃棄、「零式艦戦21型」x3、「零式艦戦52型」x3<br>ボーキサイト1,800を準備せよ！(任務達成後、準備した装備・ボーキサイトは消費します)",
     "desc": "废弃「舰上战斗机」「舰上爆击机」「舰上攻击机」各x4，准备「零式舰战21型」x3、「零式舰战52型」x3、<br>铝土x1,800！(任务达成后，准备的装备・铝土将被消费)"
+  },
+  "1121": {
+    "code": "1121",
+    "name_jp": "【年末年始】鎮守府大掃除！良いお年を！",
+    "name": "[New Year's Holiday] Naval Base Deep Clean! Have a Happy New Year!",
+    "desc_jp": "【年末年始鎮守府大掃除】「小口径主砲」「中口径主砲」「水上偵察機」x各12を廃棄。<br>「九六式艦戦」x8、「九四式爆雷投射機」x6、燃料2,026を準備、提督の皆さん、よいお年を！",
+    "desc": "Proceed to scrap 12x Small Caliber Main Guns, 12x Medium Caliber Main Guns and 12x Seaplanes and have 8x Type 96 Figher, 6x Type 94 Depth Charge Projector and 2026x fuel (All resources and Materials will be consumed upon completion)"
   },
   "1123": {
     "code": "Fy10",
