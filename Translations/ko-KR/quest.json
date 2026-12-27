@@ -1,5 +1,5 @@
 ﻿{
-  "version": "21030872",
+  "version": "21030873",
   "101": {
     "code": "A1",
     "name_jp": "はじめての「編成」！",
@@ -4172,6 +4172,13 @@
     "desc_jp": "「藤波改二」旗艦、艦隊に「鳥海」及び第三十二駆逐隊1隻を含む部隊で、沖ノ島海域、沖ノ島沖、<br>タウイタウイ泊地沖(深部)、サーモン海域北方に出撃！「鳥海」を護衛しつつ、遊弋する敵を痛打せよ！",
     "desc": "「후지나미 개2」 기함, 함대에 「쵸카이」 및 제32구축대 1척을 포함한 부대로 오키노시마 해역, 오키노시마 앞바다, 타위타위 정박지 앞바다(심부), 서먼 해역 북방에 출격! 「쵸카이」를 호위하면서 유항하는 적을 통타하라!"
   },
+  "1024": {
+    "code": "1024",
+    "name_jp": "【年末年始】大掃除部隊、海上戦闘哨戒！",
+    "name": "[New Year's Holiday] Deep-Cleaning Squad, Commence Maritime Combat Patrol!",
+    "desc_jp": "旗艦に「曙」または「対馬」、旗艦を含む駆逐艦x3以上または海防艦x2以上の哨戒隊で、製油所地帯沿岸、<br>鎮守府近海、南西諸島近海、北方海域モーレイ海の哨戒を実施！年末年始、警戒を厳に！",
+    "desc": "Organize a fleet with Akebono or Tsushima as flagship and a total of 3DD or 2DE in your fleet and score an S rank at the boss nodes on 1-3, 1-5, 2-1 and 3-1"
+  },
   "1025": {
     "code": "B208",
     "name_jp": "精鋭十一駆「白雪改二」、抜錨します！",
@@ -4521,6 +4528,13 @@
     "name": "【공창 임무】 이호 잠수함 장비의 확충",
     "desc_jp": "旗艦潜水艦第1スロに「零式水上偵察機」(★+4以上)。「零式水上偵察機」x8廃棄。魚雷装備x15<br>を廃棄。「九三式水中聴音機」x4、新型航空兵装資材x1、開発資材x60、新型兵装資材x1を準備せよ！",
     "desc": "기함 잠수함 제1슬롯에 「0식 수상정찰기」(★+4 이상)를 장착. 「0식 수상정찰기」 8개 폐기. 어뢰 장비 15개를 폐기. 「93식 수중청음기」 4개, 신형 항공 병장 자재 1개, 개발자재 60개, 신형 병장 자재 1개를 준비하라!"
+  },
+  "1146": {
+    "code": "1146",
+    "name_jp": "【年末年始】拡張大掃除&特別資源輸出-I",
+    "name": "[New Year's Holiday] Major Cleanup & Special Resource Export I",
+    "desc_jp": "【拡張大掃除及び1号特別資源輸出】「艦上爆撃機」「艦上攻撃機」x各9、「魚雷」装備x18廃棄。<br>「三式爆雷投射機」x6、「家具箱(中)」x26、鋼材2,026を準備！1号特別資源輸出を実施せよ！",
+    "desc": "Proceed to scrap 9x Carrier based Dive Bomber, 9x Carrier Based Torpedo Bomber and 18x Torpedo and have 6x Type 3 Depth Charge Projector, 26x Furniture Box (Medium) and 2026 steel (All resources and Materials will be consumed upon completion)"
   },
   "1148": {
     "code": "F130",

@@ -13993,5 +13993,35 @@
     "tracker": "",
     "trackerV2": "{\"QuestId\":1121,\"Tasks\":[{\"type\":8,\"Category\":1,\"Count\":12},{\"type\":8,\"Category\":2,\"Count\":12},{\"type\":8,\"Category\":10,\"Count\":12}],\"Conditions\":{\"Definitions\":[]}}",
     "progressResetType": null
+  },
+  {
+    "id": 955,
+    "api_id": 1024,
+    "code": "1024",
+    "name_jp": "【年末年始】大掃除部隊、海上戦闘哨戒！",
+    "name_en": "[New Year's Holiday] Deep-Cleaning Squad, Commence Maritime Combat Patrol!",
+    "desc_jp": "旗艦に「曙」または「対馬」、旗艦を含む駆逐艦x3以上または海防艦x2以上の哨戒隊で、製油所地帯沿岸、<br>鎮守府近海、南西諸島近海、北方海域モーレイ海の哨戒を実施！年末年始、警戒を厳に！",
+    "desc_en": "Organize a fleet with Akebono or Tsushima as flagship and a total of 3DD or 2DE in your fleet and score an S rank at the boss nodes on 1-3, 1-5, 2-1 and 3-1",
+    "added_update_id": 101,
+    "removed_update_id": null,
+    "season_id": 50,
+    "tracker": "",
+    "trackerV2": "{\"QuestId\":1024,\"Tasks\":[{\"type\":1,\"Map\":{\"AreaId\":1,\"InfoId\":3,\"Display\":\"1-3\"},\"Rank\":6,\"Count\":1},{\"type\":1,\"Map\":{\"AreaId\":1,\"InfoId\":5,\"Display\":\"1-5\"},\"Rank\":6,\"Count\":1},{\"type\":1,\"Map\":{\"AreaId\":2,\"InfoId\":1,\"Display\":\"2-1\"},\"Rank\":6,\"Count\":1},{\"type\":1,\"Map\":{\"AreaId\":3,\"InfoId\":1,\"Display\":\"3-1\"},\"Rank\":6,\"Count\":1}],\"Conditions\":{\"Definitions\":[],\"Condition\":{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":6,\"Positions\":[1],\"Condition\":{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":3,\"Id\":540,\"Remodel\":0},{\"type\":3,\"Id\":15,\"Remodel\":0}]}}]},{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":7,\"Count\":3,\"Operator\":0,\"Condition\":{\"type\":4,\"ShipType\":2}},{\"type\":7,\"Count\":2,\"Operator\":0,\"Condition\":{\"type\":4,\"ShipType\":1}}]}]}}}",
+    "progressResetType": null
+  },
+  {
+    "id": 956,
+    "api_id": 1146,
+    "code": "1146",
+    "name_jp": "【年末年始】拡張大掃除&特別資源輸出-I",
+    "name_en": "[New Year's Holiday] Major Cleanup & Special Resource Export I",
+    "desc_jp": "【拡張大掃除及び1号特別資源輸出】「艦上爆撃機」「艦上攻撃機」x各9、「魚雷」装備x18廃棄。<br>「三式爆雷投射機」x6、「家具箱(中)」x26、鋼材2,026を準備！1号特別資源輸出を実施せよ！",
+    "desc_en": "Proceed to scrap 9x Carrier based Dive Bomber, 9x Carrier Based Torpedo Bomber and 18x Torpedo and have 6x Type 3 Depth Charge Projector, 26x Furniture Box (Medium) and 2026 steel (All resources and Materials will be consumed upon completion)",
+    "added_update_id": 101,
+    "removed_update_id": null,
+    "season_id": 50,
+    "tracker": "",
+    "trackerV2": "{\"QuestId\":1146,\"Tasks\":[{\"type\":8,\"Category\":7,\"Count\":9},{\"type\":8,\"Category\":8,\"Count\":9},{\"type\":8,\"Category\":5,\"Count\":18}],\"Conditions\":{\"Definitions\":[]}}",
+    "progressResetType": null
   }
 ]
