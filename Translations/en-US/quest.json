@@ -1,5 +1,5 @@
 ﻿{
-  "version": "21030852",
+  "version": "21030853",
   "101": {
     "code": "A1",
     "name_jp": "はじめての「編成」！",
@@ -4177,7 +4177,7 @@
     "name_jp": "【年末年始】大掃除部隊、海上戦闘哨戒！",
     "name": "[New Year's Holiday] Deep-Cleaning Squad, Commence Maritime Combat Patrol!",
     "desc_jp": "旗艦に「曙」または「対馬」、旗艦を含む駆逐艦x3以上または海防艦x2以上の哨戒隊で、製油所地帯沿岸、<br>鎮守府近海、南西諸島近海、北方海域モーレイ海の哨戒を実施！年末年始、警戒を厳に！",
-    "desc": "Organize a fleet with Akebono or Tsushima as flagship and a total of 3DD or 2DE in your fleet and score an S rank at the boss nodes on 1-3, 1-5, 2-1 and 3-1"
+    "desc": "Organize a fleet with Akebono as flagship and a total of 3DD or Tsushima as flagship and a total of 2DE in your fleet and score an S rank at the boss nodes on 1-3, 1-5, 2-1 and 3-1"
   },
   "1025": {
     "code": "B208",
