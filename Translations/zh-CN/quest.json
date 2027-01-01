@@ -1,5 +1,5 @@
 ﻿{
-  "version": "21030855",
+  "version": "21030856",
   "101": {
     "code": "A1",
     "name_jp": "はじめての「編成」！",
@@ -2981,6 +2981,13 @@
     "name": "Happy New Year and an Abundant Harvest! 2027 Fleet, Weigh Anchor!",
     "desc_jp": "旗艦に「吹雪改三/護(六式)」「島風」「能代」のいずれかを配備、随伴艦に駆逐3隻または海防艦2隻以上<br>を含む艦隊で抜錨！ 南西諸島沖、製油所地帯沿岸、鎮守府近海に展開！新春の近海を徹底哨戒せよ！",
     "desc": "Organize a fleet with Fubuki Kai San/Go (Type 6)/Shimakaze/Noshiro as flagship with 3 other DD or 2 DE in your fleet and score an A rank at the boss nodes on 1-2, 1-3 and 1-5 twice each"
+  },
+  "802": {
+    "code": "2701 B2",
+    "name_jp": "迎春！令和九年、精鋭巡洋艦戦隊、出撃始めッ！",
+    "name": "Happy New Year! In the 9th Year of the Reiwa Era, Elite Cruiser Squadron, Sortie!",
+    "desc_jp": "精鋭巡洋艦3隻以上を旗艦を含む基幹戦力として、駆逐艦2隻以上が随伴する艦隊で、南西諸島防衛線、<br>南西諸島近海、バシー海峡、東部オリョール海に出撃！各作戦海域敵主力の捕捉撃滅を図れ！",
+    "desc": "Organize a fleet with 3 CA(V)/CL(T)/CT with one as flagship and 2 DD in your fleet and score an S rank at the boss nodes on 1-4, 2-1, 2-2, and 2-3"
   },
   "805": {
     "code": "B58",
