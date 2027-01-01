@@ -977,5 +977,16 @@
     "live_update": false,
     "maint_start_tweet": "https://x.com/KanColle_STAFF/status/2136449960103002450",
     "maint_end_tweet": ""
+  },
+  {
+    "id": 102,
+    "start_date": "2027-01-01T00:00:00",
+    "start_time": "00:00:00",
+    "end_time": null,
+    "name": "NY 2027",
+    "description": "",
+    "live_update": true,
+    "maint_start_tweet": "",
+    "maint_end_tweet": ""
   }
 ]

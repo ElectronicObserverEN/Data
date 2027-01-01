@@ -286,5 +286,11 @@
     "name": "NY Holidays 2026",
     "added_update_id": 101,
     "removed_update_id": null
+  },
+  {
+    "id": 51,
+    "name": "NY 2027",
+    "added_update_id": 102,
+    "removed_update_id": null
   }
 ]
