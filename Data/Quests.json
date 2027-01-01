@@ -14083,5 +14083,50 @@
     "tracker": "",
     "trackerV2": "{\"QuestId\":802,\"Tasks\":[{\"type\":1,\"Map\":{\"AreaId\":1,\"InfoId\":4,\"Display\":\"1-4\"},\"Rank\":6,\"Count\":1},{\"type\":1,\"Map\":{\"AreaId\":2,\"InfoId\":1,\"Display\":\"2-1\"},\"Rank\":6,\"Count\":1},{\"type\":1,\"Map\":{\"AreaId\":2,\"InfoId\":2,\"Display\":\"2-2\"},\"Rank\":6,\"Count\":1},{\"type\":1,\"Map\":{\"AreaId\":2,\"InfoId\":3,\"Display\":\"2-3\"},\"Rank\":6,\"Count\":1}],\"Conditions\":{\"Definitions\":[{\"Name\":\"A\",\"Condition\":{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":4,\"ShipType\":5},{\"type\":4,\"ShipType\":6},{\"type\":4,\"ShipType\":3},{\"type\":4,\"ShipType\":4},{\"type\":4,\"ShipType\":21}]}}],\"Condition\":{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":7,\"Count\":3,\"Operator\":0,\"Condition\":{\"type\":2,\"Reference\":\"A\"}}]},{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":6,\"Positions\":[1],\"Condition\":{\"type\":2,\"Reference\":\"A\"}}]},{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":7,\"Count\":2,\"Operator\":0,\"Condition\":{\"type\":4,\"ShipType\":2}}]}]}}}",
     "progressResetType": null
+  },
+  {
+    "id": 961,
+    "api_id": 803,
+    "code": "2701 B3",
+    "name_jp": "恭賀新年2027年！高速機動部隊、北方新春哨戒！",
+    "name_en": "Happy 2027! Carrier Task Force, Patrol the Northern Waters for the New Year!",
+    "desc_jp": "旗艦に軽空母、巡洋艦1隻、駆逐艦2隻以上が随伴した高速の空母機動部隊で、北方海域モーレイ海、<br>アルフォンシーノ方面、北方海域全域、北方AL海域に展開！敵艦隊を捜索、これを撃滅せよ！",
+    "desc_en": "Organize a fast fleet with a CVL as flagship, 1 CA(V)/CL(T)/CT and 2 DD in your fleet and score an S rank at the boss nodes on 3-1, 3-3, 3-4 and 3-5.",
+    "added_update_id": 102,
+    "removed_update_id": null,
+    "season_id": 51,
+    "tracker": "",
+    "trackerV2": "",
+    "progressResetType": null
+  },
+  {
+    "id": 962,
+    "api_id": 1174,
+    "code": "2701 F1",
+    "name_jp": "【拡張限定工廠任務】旧式兵装の特別新春改修",
+    "name_en": "[Exclusive Arsenal Expansion Quest] Special New Year Remodeling of Legacy Armaments",
+    "desc_jp": "旗艦に「吹雪改三護(六式)」または「島風」。2番艦「浦波」第一スロ「12.7cm連装砲A型改二」(★max)<br>を装備。「12.7cm連装高角砲」x12廃棄。工廠資源x1、新型砲熕兵装資材x1、開発資材x8を準備！",
+    "desc_en": "Have Fubuki Kai San Go (Type 6) or Shimakaze as secretary flagship and Uranami as second ship. Have Uranami equip a ★max 12.7cm Twin Gun Mount Model A Kai 2 in the first slot and then proceed to scrap 12x 12.7cm Twin High-angle Gun and have 1x Arsenal Resource, 1x New Model Gun Mount Improvement Material and 8x Development Materials (All resources and Materials will be consumed upon completion)",
+    "added_update_id": 102,
+    "removed_update_id": null,
+    "season_id": 51,
+    "tracker": "",
+    "trackerV2": "{\"QuestId\":1174,\"Tasks\":[{\"type\":7,\"Id\":10,\"Count\":12}],\"Conditions\":{\"Definitions\":[],\"Condition\":{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":6,\"Positions\":[1],\"Condition\":{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":3,\"Id\":1040,\"Remodel\":1},{\"type\":3,\"Id\":50,\"Remodel\":0}]}},{\"type\":6,\"Positions\":[2],\"Condition\":{\"type\":3,\"Id\":486,\"Remodel\":0}}]}}}",
+    "progressResetType": null
+  },
+  {
+    "id": 963,
+    "api_id": 378,
+    "code": "2701 Cw1",
+    "name_jp": "新春限定！第六艦隊特別演習二〇二七",
+    "name_en": "New Year Limited! 6th Fleet Special Exercises 2027",
+    "desc_jp": "【第六艦隊新春特別演習】旗艦潜水母艦、潜水母艦及び潜水艦計3隻(潜水艦1隻以上含む)以上の<br>新春第六艦隊で、本日中に演習【A判定】勝利5回以上を達成せよ！第六艦隊新春演習、始めっ！",
+    "desc_en": "Organize a fleet with an AS as flagship, 1 SS(V) and another 1 AS/SS(V) in your fleet and score A rank five times in PvP",
+    "added_update_id": 102,
+    "removed_update_id": null,
+    "season_id": 51,
+    "tracker": "",
+    "trackerV2": "{\"QuestId\":378,\"Tasks\":[{\"type\":6,\"Rank\":5,\"Count\":5}],\"Conditions\":{\"Definitions\":[],\"Condition\":{\"type\":0,\"Operator\":0,\"Conditions\":[{\"type\":6,\"Positions\":[1],\"Condition\":{\"type\":4,\"ShipType\":20}},{\"type\":7,\"Count\":1,\"Operator\":0,\"Condition\":{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":4,\"ShipType\":13},{\"type\":4,\"ShipType\":14}]}},{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":7,\"Count\":2,\"Operator\":0,\"Condition\":{\"type\":4,\"ShipType\":20}},{\"type\":7,\"Count\":2,\"Operator\":0,\"Condition\":{\"type\":0,\"Operator\":1,\"Conditions\":[{\"type\":4,\"ShipType\":13},{\"type\":4,\"ShipType\":14}]}}]}]}}}",
+    "progressResetType": 1
   }
 ]
